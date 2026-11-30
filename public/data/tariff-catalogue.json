@@ -25,7 +25,7 @@
       "cost": null
     },
     {
-      "tariff": "OE-FIX-12M-26-11-09",
+      "tariff": "OE-FIX-12M-26-11-27",
       "type": "E",
       "category": "Fixed",
       "cost": null
@@ -63,7 +63,7 @@
       "cost": null
     },
     {
-      "tariff": "OE-FIX-12M-26-11-09",
+      "tariff": "OE-FIX-12M-26-11-27",
       "type": "G",
       "category": "Fixed",
       "cost": null
