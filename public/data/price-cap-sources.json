@@ -3,6 +3,51 @@
   "updates": [
     {
       "period": {
+        "effectiveFrom": "2027-01-01",
+        "effectiveTo": "2027-03-31"
+      },
+      "retrievedAt": "2026-12-12",
+      "vatBasis": "Rates include VAT where charged: electricity 0% VAT (temporary zero rate 2026-10-01 to 2027-06-30); gas includes 5% VAT.",
+      "sources": [
+        {
+          "title": "Ofgem: changes to the energy price cap (timetable)",
+          "url": "https://www.ofgem.gov.uk/energy-regulation/domestic-and-non-domestic/energy-pricing-rules/energy-price-cap",
+          "publisher": "Ofgem"
+        },
+        {
+          "title": "Ofgem: energy price cap announcement",
+          "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
+          "publisher": "Ofgem"
+        },
+        {
+          "title": "Ofgem: typical domestic consumption values decision (PDF)",
+          "url": "https://www.ofgem.gov.uk/sites/default/files/2026-05/Review%20of%20typical%20domestic%20consumption%20values%20decision.pdf",
+          "publisher": "Ofgem"
+        },
+        {
+          "title": "Ofgem: energy price cap cap tables (PDF)",
+          "url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/energy-price-cap-levels-1-January-to-31-March-2027.pdf",
+          "publisher": "Ofgem"
+        },
+        {
+          "title": "Ofgem: summary of changes to the energy price cap (PDF)",
+          "url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/summary-of-changes-to-energy-price-cap-1-January-to-31-March-2027.pdf",
+          "publisher": "Ofgem"
+        },
+        {
+          "title": "Ofgem: energy price cap unit rates and standing charges",
+          "url": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+          "publisher": "Ofgem"
+        }
+      ],
+      "attribution": {
+        "text": "Data: UtilityPrices (https://utilityprices.co.uk/energy-price-cap), from Ofgem. Licensed under CC BY 4.0. Contains public sector information licensed under the Open Government Licence v3.0.",
+        "url": "https://utilityprices.co.uk/energy-price-cap"
+      },
+      "licence": "CC-BY-4.0"
+    },
+    {
+      "period": {
         "effectiveFrom": "2026-10-01",
         "effectiveTo": "2026-12-31"
       },
