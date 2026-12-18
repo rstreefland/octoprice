@@ -351,9 +351,8 @@ test("July 2026 backfill covers all regions and survives subsequent API updates 
   const sources = priceCapSourcesSchema.parse(
     JSON.parse(readFileSync("public/data/price-cap-sources.json", "utf8")),
   );
-  const julyRows = parsePriceCapTsv(text).filter(
-    (row) => row.Date === "2026-07-01",
-  );
+  const rows = parsePriceCapTsv(text);
+  const julyRows = rows.filter((row) => row.Date === "2026-07-01");
   deepStrictEqual(
     julyRows.map(({ Region, E, G, ES, GS }) => [Region, E, G, ES, GS]),
     [
@@ -383,10 +382,22 @@ test("July 2026 backfill covers all regions and survives subsequent API updates 
       },
     ],
   );
+  const latestDate = rows
+    .map((row) => row.Date)
+    .sort()
+    .at(-1);
+  ok(latestDate);
+  const nextYear = Number(latestDate.slice(0, 4)) + 1;
+  const subsequentUpdate = fixture();
+  subsequentUpdate.regions.period = {
+    effectiveFrom: `${nextYear}-01-01`,
+    effectiveTo: `${nextYear}-03-31`,
+  };
+  subsequentUpdate.summary.period = subsequentUpdate.regions.period;
   const merged = mergePriceCapUpdate({
     text,
     sources,
-    update: parseUtilityPricesUpdate(fixture()),
+    update: parseUtilityPricesUpdate(subsequentUpdate),
   });
   deepStrictEqual(merged.sources.backfills, sources.backfills);
   deepStrictEqual(
